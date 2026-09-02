@@ -1,0 +1,489 @@
+{
+  "total": 43,
+  "used_count": 43,
+  "unused_count": 0,
+  "used": [
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\facotory-wide.png",
+        "rel_path": "facotory-wide.png",
+        "filename": "facotory-wide.png",
+        "web_path": "/images/facotory-wide.png"
+      },
+      "matched_files": [
+        "src/components/hero/hero.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\factory-wide.webp",
+        "rel_path": "factory-wide.webp",
+        "filename": "factory-wide.webp",
+        "web_path": "/images/factory-wide.webp"
+      },
+      "matched_files": [
+        "src/app/about/page.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\factory.webp",
+        "rel_path": "factory.webp",
+        "filename": "factory.webp",
+        "web_path": "/images/factory.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\og-default.webp",
+        "rel_path": "og-default.webp",
+        "filename": "og-default.webp",
+        "web_path": "/images/og-default.webp"
+      },
+      "matched_files": [
+        "src/lib/seo.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\bending.png",
+        "rel_path": "applications/bending.png",
+        "filename": "bending.png",
+        "web_path": "/images/applications/bending.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\blanking.png",
+        "rel_path": "applications/blanking.png",
+        "filename": "blanking.png",
+        "web_path": "/images/applications/blanking.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\component-manufacturing.png",
+        "rel_path": "applications/component-manufacturing.png",
+        "filename": "component-manufacturing.png",
+        "web_path": "/images/applications/component-manufacturing.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\forming.png",
+        "rel_path": "applications/forming.png",
+        "filename": "forming.png",
+        "web_path": "/images/applications/forming.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\punching.png",
+        "rel_path": "applications/punching.png",
+        "filename": "punching.png",
+        "web_path": "/images/applications/punching.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\sheet-metal-processing.png",
+        "rel_path": "applications/sheet-metal-processing.png",
+        "filename": "sheet-metal-processing.png",
+        "web_path": "/images/applications/sheet-metal-processing.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\applications\\stamping.png",
+        "rel_path": "applications/stamping.png",
+        "filename": "stamping.png",
+        "web_path": "/images/applications/stamping.png"
+      },
+      "matched_files": [
+        "src/data/applications.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\appliances.webp",
+        "rel_path": "industries/appliances.webp",
+        "filename": "appliances.webp",
+        "web_path": "/images/industries/appliances.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\automotive-components.webp",
+        "rel_path": "industries/automotive-components.webp",
+        "filename": "automotive-components.webp",
+        "web_path": "/images/industries/automotive-components.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\electrical-equipment.webp",
+        "rel_path": "industries/electrical-equipment.webp",
+        "filename": "electrical-equipment.webp",
+        "web_path": "/images/industries/electrical-equipment.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\engineering-workshops.webp",
+        "rel_path": "industries/engineering-workshops.webp",
+        "filename": "engineering-workshops.webp",
+        "web_path": "/images/industries/engineering-workshops.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\general-manufacturing.webp",
+        "rel_path": "industries/general-manufacturing.webp",
+        "filename": "general-manufacturing.webp",
+        "web_path": "/images/industries/general-manufacturing.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\hardware-manufacturing.webp",
+        "rel_path": "industries/hardware-manufacturing.webp",
+        "filename": "hardware-manufacturing.webp",
+        "web_path": "/images/industries/hardware-manufacturing.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\industrial-components.webp",
+        "rel_path": "industries/industrial-components.webp",
+        "filename": "industrial-components.webp",
+        "web_path": "/images/industries/industrial-components.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\industries\\sheet-metal-fabrication.webp",
+        "rel_path": "industries/sheet-metal-fabrication.webp",
+        "filename": "sheet-metal-fabrication.webp",
+        "web_path": "/images/industries/sheet-metal-fabrication.webp"
+      },
+      "matched_files": [
+        "src/data/industries.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\infrastructure\\assembly-area.webp",
+        "rel_path": "infrastructure/assembly-area.webp",
+        "filename": "assembly-area.webp",
+        "web_path": "/images/infrastructure/assembly-area.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\infrastructure\\engineering-team.webp",
+        "rel_path": "infrastructure/engineering-team.webp",
+        "filename": "engineering-team.webp",
+        "web_path": "/images/infrastructure/engineering-team.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\infrastructure\\factory.webp",
+        "rel_path": "infrastructure/factory.webp",
+        "filename": "factory.webp",
+        "web_path": "/images/infrastructure/factory.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\infrastructure\\machine-shop.webp",
+        "rel_path": "infrastructure/machine-shop.webp",
+        "filename": "machine-shop.webp",
+        "web_path": "/images/infrastructure/machine-shop.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\infrastructure\\quality-inspection.webp",
+        "rel_path": "infrastructure/quality-inspection.webp",
+        "filename": "quality-inspection.webp",
+        "web_path": "/images/infrastructure/quality-inspection.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\infrastructure\\testing-area.webp",
+        "rel_path": "infrastructure/testing-area.webp",
+        "filename": "testing-area.webp",
+        "web_path": "/images/infrastructure/testing-area.webp"
+      },
+      "matched_files": [
+        "src/app/infrastructure/page.jsx",
+        "src/components/sections/infrastructure-section.jsx"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\h-type-press-machine-1.png",
+        "rel_path": "products/h-type-press-machine-1.png",
+        "filename": "h-type-press-machine-1.png",
+        "web_path": "/images/products/h-type-press-machine-1.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\h-type-press-machine-2.png",
+        "rel_path": "products/h-type-press-machine-2.png",
+        "filename": "h-type-press-machine-2.png",
+        "web_path": "/images/products/h-type-press-machine-2.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\h-type-press-machine-3.png",
+        "rel_path": "products/h-type-press-machine-3.png",
+        "filename": "h-type-press-machine-3.png",
+        "web_path": "/images/products/h-type-press-machine-3.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\hydraulic-press-machine-1.png",
+        "rel_path": "products/hydraulic-press-machine-1.png",
+        "filename": "hydraulic-press-machine-1.png",
+        "web_path": "/images/products/hydraulic-press-machine-1.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\hydraulic-press-machine-2.png",
+        "rel_path": "products/hydraulic-press-machine-2.png",
+        "filename": "hydraulic-press-machine-2.png",
+        "web_path": "/images/products/hydraulic-press-machine-2.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\hydraulic-press-machine-3.png",
+        "rel_path": "products/hydraulic-press-machine-3.png",
+        "filename": "hydraulic-press-machine-3.png",
+        "web_path": "/images/products/hydraulic-press-machine-3.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\hydraulic-press-machine-4.png",
+        "rel_path": "products/hydraulic-press-machine-4.png",
+        "filename": "hydraulic-press-machine-4.png",
+        "web_path": "/images/products/hydraulic-press-machine-4.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\pneumatic-power-press.webp",
+        "rel_path": "products/pneumatic-power-press.webp",
+        "filename": "pneumatic-power-press.webp",
+        "web_path": "/images/products/pneumatic-power-press.webp"
+      },
+      "matched_files": [
+        "src/data/resources.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\press-1.jpeg",
+        "rel_path": "products/press-1.jpeg",
+        "filename": "press-1.jpeg",
+        "web_path": "/images/products/press-1.jpeg"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\press-4.jpeg",
+        "rel_path": "products/press-4.jpeg",
+        "filename": "press-4.jpeg",
+        "web_path": "/images/products/press-4.jpeg"
+      },
+      "matched_files": [
+        "src/components/sections/about-section.jsx",
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\press-5.jpeg",
+        "rel_path": "products/press-5.jpeg",
+        "filename": "press-5.jpeg",
+        "web_path": "/images/products/press-5.jpeg"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\press-6.jpeg",
+        "rel_path": "products/press-6.jpeg",
+        "filename": "press-6.jpeg",
+        "web_path": "/images/products/press-6.jpeg"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\shearing-machine-1.png",
+        "rel_path": "products/shearing-machine-1.png",
+        "filename": "shearing-machine-1.png",
+        "web_path": "/images/products/shearing-machine-1.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\shearing-machine-2.png",
+        "rel_path": "products/shearing-machine-2.png",
+        "filename": "shearing-machine-2.png",
+        "web_path": "/images/products/shearing-machine-2.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\products\\shearing-machine-3.png",
+        "rel_path": "products/shearing-machine-3.png",
+        "filename": "shearing-machine-3.png",
+        "web_path": "/images/products/shearing-machine-3.png"
+      },
+      "matched_files": [
+        "src/data/products.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\resources\\how-to-choose-power-press.webp",
+        "rel_path": "resources/how-to-choose-power-press.webp",
+        "filename": "how-to-choose-power-press.webp",
+        "web_path": "/images/resources/how-to-choose-power-press.webp"
+      },
+      "matched_files": [
+        "src/data/resources.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\resources\\pneumatic-vs-mechanical.webp",
+        "rel_path": "resources/pneumatic-vs-mechanical.webp",
+        "filename": "pneumatic-vs-mechanical.webp",
+        "web_path": "/images/resources/pneumatic-vs-mechanical.webp"
+      },
+      "matched_files": [
+        "src/data/resources.js"
+      ]
+    },
+    {
+      "image": {
+        "full_path": "e:\\client\\Dharmik\\Ravi-randal-enterprise\\public\\images\\resources\\what-is-pneumatic-power-press.webp",
+        "rel_path": "resources/what-is-pneumatic-power-press.webp",
+        "filename": "what-is-pneumatic-power-press.webp",
+        "web_path": "/images/resources/what-is-pneumatic-power-press.webp"
+      },
+      "matched_files": [
+        "src/data/resources.js"
+      ]
+    }
+  ],
+  "unused": []
+}
